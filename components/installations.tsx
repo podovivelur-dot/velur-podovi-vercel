@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import Image from 'next/image';
 import {useEffect,useState,useRef} from 'react';
@@ -32,7 +32,7 @@ export function Installations(){
       <div className="installations-heading"><div><p className="eyebrow">{content.eyebrow}</p><h2 id="installations-title">{content.title}</h2></div><div className="installations-intro"><span className="script">{content.script}</span><p>{content.description}</p></div></div>
       <div className="installation-grid">{content.images.map((image,i)=><figure key={image.src} className="installation-frame">
         <button onClick={e=>{opener.current=e.currentTarget;setIndex(i)}} className="installation-photo" aria-label={`${content.open}: ${image.title}`}>
-          <img src={image.src} srcSet={`${image.src.replace(".webp","-480.webp")} 480w, ${image.src} ${image.width}w`} alt={image.alt} width={image.width} height={image.height} sizes="(max-width:600px) 90vw, (max-width:1100px) 45vw, 23vw" loading="lazy" decoding="async"/>
+          <img src={image.src} srcSet={`${image.src.replace(".webp","-480.webp")} 480w, ${image.src} ${image.width}w`} alt={image.alt} width={image.width} height={image.height} sizes="(max-width:600px) 45vw, (max-width:1100px) 45vw, 23vw" loading="lazy" decoding="async"/>
           <span className="installation-open" aria-hidden="true"><ArrowUpRight size={19}/></span>
         </button>
         <figcaption><span className="installation-number">{String(i+1).padStart(2,'0')}</span><div><h3>{image.title}</h3><p>{image.caption}</p></div></figcaption>
@@ -47,3 +47,4 @@ export function Installations(){
     </DialogContent></Dialog>
   </section>
 }
+
