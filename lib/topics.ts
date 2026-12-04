@@ -1,10 +1,14 @@
-export type Topic={slug:string;title:string;description:string;intro:string;kind?:string;sections:string[][];faqs:string[][]};
+import {serviceGuides} from './service-guides';
+import {floorGuides} from './floor-guides';
+export type Topic={slug:string;title:string;description:string;intro:string;kind?:string;serviceArea?:string;examples?:string[];featuredLimit?:number;photo?:string;photoAlt?:string;related?:string[];sections:string[][];faqs:string[][]};
 export const topics:Topic[]=[
+  ...floorGuides,
+  ...serviceGuides,
   {
     "slug": "spc-podovi",
     "title": "SPC podovi u Beogradu i Pančevu",
-    "description": "SPC podovi: 20 dezena, daske 5 i 6,5 mm, pločice 5 mm i riblja kost 6,5 mm. Prodaja i dogovor o ugradnji u Beogradu i Pančevu.",
-    "intro": "Velur Podovi nudi 20 SPC dezena u četiri grupe: drvene daske debljine 5 mm i 6,5 mm, pločice od 5 mm i riblju kost od 6,5 mm. Prodaju i ugradnju dogovaramo za Beograd, Pančevo i okolinu.",
+    "description": "SPC daske, pločice i riblja kost. Pogledajte dezene, dimenzije i cene po m². Dostava širom Srbije, ugradnja u Beogradu i Pančevu.",
+    "intro": "Osnovna SPC kolekcija obuhvata daske u imitaciji drveta od 5 i 6,5 mm, pločice od 5 mm i riblju kost od 6,5 mm. Dimenzije i cene dodatnih modela navedene su uz svaki dezen. Isporuka je dostupna širom Srbije. Ugradnja preko 15 m² prvenstveno je dostupna u Beogradu i Pančevu.",
     "kind": "SPC",
     "sections": [
       [
@@ -42,8 +46,8 @@ export const topics:Topic[]=[
   {
     "slug": "lvt-podovi",
     "title": "LVT podovi u Beogradu i Pančevu",
-    "description": "12 LVT dezena debljine 2,5 mm: daske i riblja kost. Pogledajte dimenzije, nijanse i mogućnost kupovine i ugradnje u Beogradu i Pančevu.",
-    "intro": "LVT kolekcija Velur Podova ima 12 dezena debljine 2,5 mm. Šest modela je u formatu daske, a šest u formatu riblje kosti. Izbor i ugradnju dogovaramo za Beograd, Pančevo i okolinu.",
+    "description": "Uporedite LVT daske, riblju kost i ševron. Pogledajte dimenzije, nijanse i cene. Dostava širom Srbije.",
+    "intro": "LVT kolekcija obuhvata daske, riblju kost i ševron. Za svaki dezen proverite dimenzije i da li se postavlja klik sistemom ili lepljenjem prema uputstvu proizvođača. Isporuka je dostupna širom Srbije. Ugradnja preko 15 m² prvenstveno je dostupna u Beogradu i Pančevu.",
     "kind": "LVT",
     "sections": [
       [
@@ -76,6 +80,8 @@ export const topics:Topic[]=[
   },
   {
     "slug": "vinil-riblja-kost",
+    "photo": "/inspiracija/riblja-kost.webp",
+    "photoAlt": "Inspiracija za tamniji pod u slogu riblje kosti",
     "title": "Vinil riblja kost — SPC i LVT dezeni",
     "description": "Uporedite SPC riblju kost 750 × 150 × 6,5 mm i LVT riblju kost 750 × 150 × 2,5 mm. Dvanaest dezena i dogovor o ugradnji.",
     "intro": "Riblja kost je način slaganja poda. U ponudi Velur Podova nalazi se 12 vinilnih dezena za ovaj izgled: šest SPC modela od 6,5 mm i šest LVT modela od 2,5 mm. Oba formata imaju dužinu 750 mm i širinu 150 mm.",
@@ -113,7 +119,7 @@ export const topics:Topic[]=[
     "slug": "cena-vinilnih-podova",
     "title": "Cena SPC i LVT podova sa ugradnjom",
     "description": "Šta ulazi u cenu vinilnog poda: izabrani SPC/LVT model, kvadratura, priprema podloge, ugradnja, lajsne i isporuka. Zatražite konkretnu ponudu.",
-    "intro": "Ukupna cena novog SPC ili LVT poda zavisi od izabranog modela, količine i stanja podloge. Cena samog materijala po m² nije isto što i kompletna cena poda sa ugradnjom. Za tačnu ponudu javite naziv dezena, kvadraturu i lokaciju.",
+    "intro": "Ukupna cena novog SPC ili LVT poda zavisi od izabranog modela, količine i stanja podloge. Osnovna SPC kolekcija: daske 5 mm 1.990 RSD/m², kameni dezeni 5 mm 2.190 RSD/m², SPC 6,5 mm 2.390 RSD/m². Ugradnja i isporuka se obračunavaju u ponudi. Za tačnu ponudu javite naziv dezena, kvadraturu i lokaciju.",
     "sections": [
       [
         "Materijal: model i potrebna količina",
@@ -150,8 +156,8 @@ export const topics:Topic[]=[
   {
     "slug": "podrucje-rada",
     "title": "Ugradnja podova u Beogradu i Pančevu — laminat, SPC i LVT",
-    "description": "Prodaja i ugradnja laminata, SPC i LVT podova u Beogradu, Pančevu i okolini. Pošaljite kvadraturu i lokaciju za dogovor i ponudu.",
-    "intro": "Velur Podovi prodaje i ugrađuje laminat, SPC i LVT vinilne podove u Beogradu, Pančevu i okolini. Za dogovor o materijalu i radovima pozovite 061 204 4677 ili pišite na podovivelur@gmail.com.",
+    "description": "Dostava širom Srbije. Ugradnja preko 15 m² u Beogradu i Pančevu i veći projekti drugde po dogovoru. Pošaljite kvadraturu i lokaciju za dogovor i ponudu.",
+    "intro": "Podove dostavljamo širom Srbije. Ugradnju radimo za površine preko 15 m², prvenstveno u Beogradu i Pančevu. Za dogovor o materijalu i radovima pozovite 061 204 4677 ili pišite na podovivelur@gmail.com.",
     "sections": [
       [
         "Ugradnja podova u Beogradu",
@@ -163,7 +169,7 @@ export const topics:Topic[]=[
       ],
       [
         "Okolina i druge lokacije",
-        "Za adresu izvan Beograda i Pančeva javite mesto i obim projekta. Mogućnost dolaska, uslove dostave i raspoloživi termin potvrđujemo pojedinačno. Ova stranica opisuje područje rada, a ne lokacije prodajnih salona."
+        "Dostava je dostupna širom Srbije. Za ugradnju na većem projektu van Beograda ili Pančeva pošaljite mesto i kvadraturu radi dogovora o dolasku i terminu."
       ],
       [
         "Kako izgleda dogovor",
@@ -229,9 +235,10 @@ export const topics:Topic[]=[
   },
   {
     "slug": "laminat",
+    "kind": "Laminat",
     "title": "Laminat — prodaja i ugradnja u Beogradu i Pančevu",
-    "description": "Velur Podovi: prodaja i ugradnja laminata u Beogradu i Pančevu. Dogovor o modelu, količini, pripremi podloge, lajsnama i ceni. 061 204 4677.",
-    "intro": "Velur Podovi prodaje i ugrađuje laminat u Beogradu, Pančevu i okolini. Za ponudu pošaljite kvadraturu, lokaciju i željeni izgled poda. Model, dostupnost, cenu materijala i obim ugradnje potvrđujemo dogovorom.",
+    "description": "Velur Podovi: dostava laminata širom Srbije i ugradnja preko 15 m² u Beogradu i Pančevu. Dogovor o modelu, količini, pripremi podloge, lajsnama i ceni. 061 204 4677.",
+    "intro": "Velur Podovi dostavlja laminat širom Srbije. Ugradnja preko 15 m² dostupna je prvenstveno u Beogradu i Pančevu. Za ponudu pošaljite kvadraturu, lokaciju i željeni izgled poda. Model, dostupnost, cenu materijala i obim ugradnje potvrđujemo dogovorom.",
     "sections": [
       [
         "Prodaja laminata: kako odabrati model",
@@ -261,7 +268,7 @@ export const topics:Topic[]=[
     "faqs": [
       [
         "Da li Velur Podovi prodaje i ugrađuje laminat?",
-        "Da. Prodaju i ugradnju laminata dogovaramo za Beograd, Pančevo i okolinu. Telefon je 061 204 4677."
+        "Da. Laminat šaljemo širom Srbije. Ugradnju preko 15 m² dogovaramo prvenstveno za Beograd i Pančevo. Telefon je 061 204 4677."
       ],
       [
         "Gde mogu da vidim dezene laminata?",

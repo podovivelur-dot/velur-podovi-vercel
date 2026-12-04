@@ -1,0 +1,107 @@
+import type {Topic} from './topics';
+
+export const buyerGuides: Topic[] = [
+  {
+    slug:'koliko-poda-kupiti',
+    title:'Koliko poda kupiti? Kalkulator kvadrature i pakovanja',
+    description:'Izračunajte kvadraturu prostorije, dodajte rezervu po izboru i saznajte koliko punih pakovanja poda treba naručiti.',
+    intro:'Potrebnu kvadraturu dobijate množenjem dužine i širine. Nepravilnu prostoriju podelite na pravougaonike i saberite njihove površine. Pri naručivanju zaokružite naviše na puna pakovanja.',
+    sections:[
+      ['Izračunajte površinu i broj pakovanja','U kalkulator unesite izmerenu površinu, rezervu po izboru i pokrivenost jednog pakovanja koja je navedena uz konkretan pod. Ako pakovanje pokriva 2,22 m², za 42 m² bez rezerve treba 19 pakovanja, odnosno 42,18 m².'],
+      ['Kada se planira rezerva','Rezerva zavisi od oblika prostorije, smera polaganja, rezova i odabranog sloga. Za riblju kost i ševron proverite raspored i količinu sa monterom pre naručivanja.'],
+    ],
+    faqs:[['Mogu li da računam samo broj dasaka?', 'Za naručivanje je sigurnije koristiti pokrivenost pakovanja za konkretan model i zaokružiti broj pakovanja naviše.']],
+    related:['cena-vinilnih-podova','vinil-riblja-kost','podrucje-rada'],
+  },
+  {
+    slug:'podovi-za-podno-grejanje',
+    title:'SPC, laminat ili parket za podno grejanje?',
+    description:'Proverite kompatibilnost poda, dozvoljenu temperaturu i toplotni otpor obloge sa podlogom pre ugradnje preko podnog grejanja.',
+    intro:'Pod je pogodan za podno grejanje kada proizvođač konkretnog modela dozvoljava tu kombinaciju. Proverite i toplotni otpor kompletnog sloja i maksimalnu temperaturu poda.',
+    sections:[
+      ['Šta proveriti u tehničkom listu','Potražite vrstu grejnog sistema, maksimalnu temperaturu površine i uslove za podlogu ili lepak. Kod višeslojnog parketa proverite i pravila o vlažnosti i načinu montaže.'],
+      ['Šta nam pošaljite pre naručivanja','Navedite tip grejanja, model poda, stanje podloge i da li ste već odabrali podlogu ili lepak. Uporedićemo podatke koji važe za taj model.'],
+    ],
+    faqs:[['Da li deblji pod automatski slabije radi sa grejanjem?', 'Toplotni otpor zavisi od sastava i svih slojeva u sistemu. Pored debljine proverite deklarisane vrednosti za pod i podlogu.']],
+    related:['spc-podovi','laminat','parket','ugradnja'],
+  },
+  {
+    slug:'spc-preko-starih-plocica',
+    title:'Može li SPC preko starih pločica?',
+    description:'Šta proveriti pre postavljanja SPC-a preko keramike. Ravnost, fuge, labave pločice, pragovi i visina vrata.',
+    intro:'SPC može preko keramike kada su pločice stabilne, podloga suva i ravnost odgovara uputstvu za izabrani pod. Duboke fuge i prelazi mogu tražiti pripremu pre montaže.',
+    examples:['pearl-sheen','concrete-grey','blond-haze'],
+    sections:[
+      ['Pregledajte fuge i postojeću keramiku','Proverite da li se pločice pomeraju ili su oštećene. Ako su fuge duboke ili postoje visinske razlike, tražite procenu ravnosti pre dogovora o polaganju.'],
+      ['Izmerite vrata i pragove','Uporedite ukupnu visinu novog poda sa raspoloživim prostorom ispod vrata. Zabeležite prelaze u susedne prostorije i visinu fiksnih elemenata.'],
+    ],
+    faqs:[['Da li mogu da potvrdim ugradnju samo na osnovu fotografije?', 'Fotografije pomažu proceni, ali ravnost i stanje podloge treba proveriti na licu mesta kada postoje sumnja ili vidljive neravnine.']],
+    related:['spc-podovi','ugradnja','mermer-beton-travertin-podovi-za-hodnik'],
+  },
+  {
+    slug:'riblja-kost-ili-sevron',
+    title:'Riblja kost ili ševron — razlika u slaganju i izgledu',
+    description:'Prepoznajte razliku između riblje kosti i ševrona. Uporedite smer slaganja, završetak daske i uticaj rasporeda na ugradnju.',
+    intro:'Kod riblje kosti kraj jedne daske naleže na bočnu stranu druge. Kod ševrona se koso sečeni krajevi sastaju u pravilnoj liniji u obliku slova V.',
+    photo:'/inspiracija/riblja-kost.webp',photoAlt:'Pod složen u riblju kost u dnevnom prostoru',
+    examples:['veined-ivory','soft-dew','artisan-orion'],
+    sections:[
+      ['Odredite smer u prostoru','Zamišlite središnju osu šare u odnosu na ulaz, prozor i glavnu putanju kretanja. U prostoru sa više vrata proverite kako se slog oseća iz svih prolaza.'],
+      ['Proverite sistem konkretnog modela','Slog utiče na početnu liniju i rezove uz zidove. Pre poručivanja proverite sastav pakovanja, raspored levih i desnih elemenata ako ih model ima, i način montaže.'],
+    ],
+    faqs:[['Može li ista daska za oba sloga?', 'Proverite oblik i spoj konkretnog modela. U ponudi su proizvodi predviđeni za određeni slog.']],
+    related:['vinil-riblja-kost','koliko-poda-kupiti','lvt-podovi'],
+  },
+  {
+    slug:'podovi-za-kuhinju-i-trpezariju',
+    title:'Kako izabrati pod za kuhinju i trpezariju',
+    description:'Uporedite SPC, LVT, laminat i parket za kuhinju. Održavanje, spoj sa dnevnom sobom i priprema postojeće obloge.',
+    intro:'Za kuhinju prvo proverite koliko često pod dolazi u kontakt sa vodom, kako se čisti i gde prelazi u susednu prostoriju. Otpornost jezgra i uslovi za izvedeni pod čitaju se u uputstvu konkretnog sistema.',
+    photo:'/inspiracija/otvoreni-prostor.webp',photoAlt:'Laminat u otvorenoj kuhinji i trpezariji',
+    examples:['honey-lumina','pearl-sheen','caramel-travertine','delicate-vein'],
+    sections:[
+      ['Kada birati imitaciju kamena, a kada drveta','U otvorenoj kuhinji imitacija drveta može povezati kuhinju sa dnevnom sobom. Kameni dezen naglašava radnu zonu. Ako se dva poda spajaju, unapred dogovorite visinu i položaj prelaza.'],
+      ['Pitajte kako se rešava spoj uz kuhinjske elemente','Uz fotografiju navedite da li su elementi već montirani ili se tek postavljaju. Položaj fiksnih elemenata i način ugradnje izabranog poda utiču na plan radova.'],
+    ],
+    faqs:[['Da li mogu isti pod kroz kuhinju i dnevnu sobu?', 'Moguće je uz kompatibilan proizvod i pripremu. Proverite uslove ugradnje, potrebne dilatacije i dozvoljene dimenzije neprekinutog polja.']],
+    related:['spc-preko-starih-plocica','spc-podovi','laminat-ili-vinil'],
+  },
+  {
+    slug:'podovi-za-stan-sa-psom',
+    title:'Kako izabrati pod za stan sa psom ili mačkom',
+    description:'Šta gledati kod SPC-a, LVT-a, laminata ili parketa kada imate ljubimca. Tekstura, održavanje i deklarisana otpornost.',
+    intro:'Za stan sa ljubimcem uporedite teksturu pod nogama, uputstvo za čišćenje i otpornost konkretne površine. Svetliji ili šareni dekori mogu učiniti dlake i tragove manje uočljivim, zavisno od boje dlake i svetla.',
+    sections:[
+      ['Pogledajte uzorak izbliza','Uporedite glatke i teksturisane dekore. Proverite kakve su preporuke proizvođača za čišćenje i da li su sitni tragovi primetni na izabranoj nijansi.'],
+      ['Uskladite izbor sa mestima gde se prosipa voda','Kod činija i ulaza planirajte prostirku i brzo uklanjajte tečnost prema uputstvu za pod. Pri izboru razmotrite i spojeve, ivice i način ugradnje.'],
+    ],
+    faqs:[['Da li je svaki SPC otporan na kandže?', 'Otpornost na ogrebotine razlikuje se po modelu i uslovima korišćenja. Proverite deklaraciju i izaberite završnu obradu uz koju se tragovi manje primećuju.']],
+    related:['spc-podovi','lvt-podovi','podovi-u-dezenu-hrasta'],
+  },
+  {
+    slug:'spc-5-mm-ili-65-mm',
+    title:'SPC od 5 mm ili 6,5 mm — razlike i cena po m²',
+    description:'Uporedite SPC od 5 i 6,5 mm prema formatu, visini poda i ceni. Primeri dasaka, pločica i riblje kosti iz kataloga.',
+    intro:'SPC od 5 mm zauzima manje visine od modela od 6,5 mm. Za izbor prvo proverite ukupnu visinu izabranog sistema ispod vrata i na prelazima, a zatim format, deklaraciju i cenu.',
+    examples:['blond-haze','honey-lumina','pearl-sheen','burl-premium','veined-ivory'],
+    sections:[
+      ['Koliko košta osnovna SPC kolekcija?','SPC daske 5 mm koštaju 1.990 RSD/m². SPC pločice 5 mm u izgledu kamena koštaju 2.190 RSD/m². SPC od 6,5 mm košta 2.390 RSD/m². To su cene materijala iz osnovne kolekcije. Za druge modele proverite cenu uz konkretan dezen.'],
+      ['Primer obračuna za 40 m²','Za 40 m² osnovnih SPC dasaka od 5 mm, račun bez rezerve i bez zaokruživanja na pakovanja je 79.600 RSD. Kod 6,5 mm isti obračun iznosi 95.600 RSD. Konkretna količina je obično u punim pakovanjima. Isporuka, priprema podloge i ugradnja se potvrđuju posebno.'],
+      ['Šta debljina ne govori o podu','Uporedite deklarisani habajući sloj, klasu upotrebe, način montaže i uslove za podno grejanje. Ukupna debljina i habajući sloj su različiti podaci.'],
+    ],
+    faqs:[['Da li 6,5 mm rešava neravnu podlogu?','SPC traži stabilnu podlogu odgovarajuće ravnosti. Proveravaju se tolerancije iz uputstva za konkretan proizvod, bez obzira na debljinu.']],
+    related:['spc-podovi','koliko-poda-kupiti','cena-vinilnih-podova','podovi-za-podno-grejanje'],
+  },
+  {
+    slug:'klik-ili-lepljeni-vinil',
+    title:'Klik ili lepljeni vinil — šta proveriti pre kupovine',
+    description:'Uporedite klik i lepljeni pod prema pripremi podloge, visini i zahtevima prostora. Šta pitati za SPC i LVT.',
+    intro:'Klik sistem spaja elemente mehanički prema uputstvu proizvođača. Lepljeni vinil se postavlja na pripremljenu podlogu kompatibilnim lepkom. Potrebne su različite provere podloge i završnih detalja.',
+    sections:[
+      ['Ako menjate postojeći pod','Izmerite dostupnu visinu ispod vrata i na prelazima. Pošaljite fotografije i napišite da li prethodna obloga ostaje. Konstrukcija i način ugradnje konkretnog modela određuju potrebnu pripremu.'],
+      ['Ako je pod u poslovnom prostoru','Navedite koliko se kroz objekat prolazi, postoji li oprema na točkićima i kako se prostor čisti. Proverite deklaraciju konkretnog poda i odgovarajući sistem montaže pre naručivanja.'],
+    ],
+    faqs:[['Da li svaki SPC ili LVT ima klik sistem?','Proverite specifikaciju konkretnog modela i preporučeni način montaže. Sama oznaka SPC ili LVT ne zamenjuje uputstvo proizvođača.']],
+    related:['spc-podovi','lvt-podovi','spc-podovi-za-poslovne-prostore','ugradnja-podova-beograd'],
+  },
+];
