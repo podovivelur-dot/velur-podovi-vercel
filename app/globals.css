@@ -271,7 +271,6 @@ html,body{max-width:100%;overflow-x:clip}main{min-width:0}.container>*{min-width
 @media (max-width: 800px) {
   .mobile-scroll-hint { display: block; font-size: .875rem; color: var(--muted); margin: 0 0 .6rem; }
 
-  .catalog-layout .catalog-groups .product-grid,
   .installation-grid,
   .interior-grid {
     display: flex;
@@ -288,7 +287,6 @@ html,body{max-width:100%;overflow-x:clip}main{min-width:0}.container>*{min-width
     scrollbar-color: var(--copper) var(--sand);
   }
 
-  .catalog-layout .catalog-groups .product-grid > .product-card,
   .installation-grid > .installation-frame,
   .interior-grid > figure {
     flex: 0 0 min(83%, 360px);
@@ -297,13 +295,6 @@ html,body{max-width:100%;overflow-x:clip}main{min-width:0}.container>*{min-width
     margin: 0;
     scroll-snap-align: start;
   }
-
-  .catalog-layout .catalog-groups .product-grid > .product-card {
-    align-self: stretch;
-    overflow-wrap: anywhere;
-  }
-
-  .catalog-layout .catalog-groups .product-card > p { min-height: 0; }
 
   .installations-section .installation-grid > .installation-frame {
     padding-top: 0;
@@ -345,4 +336,45 @@ html,body{max-width:100%;overflow-x:clip}main{min-width:0}.container>*{min-width
 .installation-area-links { display: flex; flex-wrap: wrap; gap: .6rem 1rem; margin-top: .65rem; }
 @media(max-width:620px) {
   .helpful-topics .topic-featured, .helpful-topics .topic-more nav { grid-template-columns: 1fr; }
+}
+
+.product-dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  margin-top: 24px;
+}
+
+.product-dialog-actions > .text-link {
+  max-width: 100%;
+  white-space: normal;
+}
+
+@media (max-width: 800px) {
+  .catalog-layout .catalog-design-strip {
+    display: flex !important;
+    flex-flow: row nowrap;
+    align-items: stretch;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    gap: 12px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+    scroll-padding-inline: 3px;
+    padding: 3px 3px 12px;
+    scrollbar-width: thin;
+  }
+
+  .catalog-layout .catalog-design-strip > .product-card {
+    flex: 0 0 min(84%, 360px);
+    max-width: none;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    scroll-snap-align: start;
+  }
+
+  .catalog-layout .catalog-design-strip .product-card > p { min-height: 0; }
 }
