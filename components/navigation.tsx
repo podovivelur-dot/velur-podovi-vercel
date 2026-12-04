@@ -1,3 +1,4 @@
-import NextLink from 'next/link';
 import type {ComponentProps} from 'react';
-export default function Link(props:ComponentProps<typeof NextLink>){return <NextLink prefetch={false} {...props}/>;}
+// Native document navigation is intentional. It works with both Next.js and
+// the published Worker, including keyboard, new-tab and no-JavaScript use.
+export default function Link(props:ComponentProps<'a'>){return <a {...props}/>}

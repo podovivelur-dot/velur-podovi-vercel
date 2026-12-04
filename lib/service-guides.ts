@@ -1,0 +1,65 @@
+import type {Topic} from './topics';
+
+export const serviceGuides: Topic[] = [
+  {
+    slug:'ugradnja-podova-pancevo',
+    title:'Ugradnja podova u Pančevu — SPC, LVT i laminat',
+    description:'Dogovorite ugradnju SPC-a, LVT-a ili laminata preko 15 m² u Pančevu. Saznajte šta da fotografišete i šta ulazi u ponudu.',
+    intro:'Velur Podovi ugrađuje SPC, LVT i laminat u Pančevu za površine preko 15 m². Za procenu pošaljite kvadraturu, lokaciju i fotografije postojećeg poda i pragova.',
+    serviceArea:'Pančevo',
+    sections:[
+      ['Renoviranje stana ili kuće','Ako stari pod ostaje, navedite da li je to keramika, parket ili druga obloga. Fotografija praga pomaže da se planira prelaz, dok stanje i ravnost podloge određuju potrebnu pripremu.'],
+      ['Jedan dezen kroz više prostorija','Pošaljite mere svake sobe i hodnika, kao i položaj i širinu vrata. Kod nastavka poda kroz više prostorija treba planirati smer dasaka, prelaze, rezove i pravila proizvođača o neprekinutom polju.'],
+      ['Šta potvrđujemo pre radova','U ponudi dogovaramo materijal, pripremu podloge, ugradnju, završne elemente i isporuku. Termin potvrđujemo kad utvrdimo obim posla i dostupnost odabranog dezena.'],
+    ],
+    faqs:[['Da li prvo moram da izaberem dezen?','Možete poslati slike i mere i pre odabira. Napišite koji izgled želite i da li imate podno grejanje ili postojeću oblogu.']],
+    related:['spc-podovi-pancevo','lvt-podovi-pancevo','laminat-pancevo','spc-preko-starih-plocica','koliko-poda-kupiti'],
+  },
+  {
+    slug:'ugradnja-podova-beograd',
+    title:'Ugradnja podova u Beogradu — SPC, LVT i laminat',
+    description:'Ugradnja SPC, LVT i laminatnih podova preko 15 m² u Beogradu. Pošaljite opštinu, kvadraturu i fotografije za procenu radova.',
+    intro:'Velur Podovi ugrađuje SPC, LVT i laminat u Beogradu za površine preko 15 m². Za ponudu navedite opštinu, kvadraturu, sprat i trenutno stanje poda.',
+    serviceArea:'Beograd',
+    sections:[
+      ['Organizujte isporuku i pristup objektu','Navedite ima li lifta, mesta za istovar i ograničenja za izvođenje radova u zgradi. Ako je prostor zauzet, napišite koje prostorije mogu prve da se rade.'],
+      ['Ugradnja u lokalu ili kancelariji','Pošaljite podatke o prohodnosti, rok i raspored zone u kojoj se radi. Za pod sa većim prometom prvo proveravamo deklarisanu namenu konkretnog proizvoda i pripremu podloge.'],
+      ['Prelaz između starog i novog poda','Ako zadržavate postojeću oblogu u delu prostora, pošaljite fotografiju i meru visinske razlike. U ponudi preciziramo obim rada i završne profile.'],
+    ],
+    faqs:[['Da li dogovarate samo kupovinu i dostavu?','Da. Izaberite dezen, navedite kvadraturu i adresu, pa proveravamo dostupnost i cenu dostave.']],
+    related:['spc-podovi-beograd','lvt-podovi-beograd','laminat-beograd','spc-podovi-za-poslovne-prostore'],
+  },
+  {
+    slug:'dostava-podova-srbija',
+    title:'Dostava SPC, LVT, laminata i parketa širom Srbije',
+    description:'Naručite pod iz kataloga uz dostavu u Beograd, Pančevo i druga mesta u Srbiji. Proverite količinu, isporuku i plaćanje pouzećem.',
+    intro:'Velur Podovi prodaje SPC, LVT, laminat, parket, brodske i kompozitne podove sa dostavom širom Srbije. Za Beograd i Pančevo možemo uz kupovinu dogovoriti i ugradnju površina preko 15 m².',
+    sections:[
+      ['Kako da dobijete cenu isporuke','Pošaljite naziv dezena, kvadraturu, grad ili opštinu i adresu. Ako je pristup otežan, navedite sprat i ima li mesta za istovar. Trošak isporuke potvrđujemo pre porudžbine.'],
+      ['Šta proveriti pre poručivanja','Uporedite uzorak, format i dimenzije. Dogovorite rezervu za rezove i zatražite obračun punih pakovanja za izabrani model. Plaćanje je pouzećem.'],
+      ['Veće količine i ugradnja','Na veće kvadrature mogući su popusti. Ako tražite i ugradnju, napišite gde je objekat. Za veće projekte van Beograda i Pančeva dogovaramo mogućnost dolaska.'],
+    ],
+    faqs:[['Da li cena poda u katalogu uključuje dostavu?','Trošak isporuke potvrđujemo pojedinačno prema adresi i količini pre porudžbine.']],
+    related:['koliko-poda-kupiti','cena-vinilnih-podova','ugradnja-podova-beograd','ugradnja-podova-pancevo'],
+  },
+  {
+    slug:'brodski-pod',
+    title:'Brodski pod od hrasta — dezeni, cene i izbor',
+    description:'Uporedite brodski pod Hrast Rustik, Markant, Natur i Select. Pogledajte uzorke i pošaljite kvadraturu za ponudu sa dostavom.',
+    intro:'U kolekciji brodskog poda uporedite četiri varijante hrasta. Razlike u nijansi, godovima i čvorovima najbolje se vide kad uzorke postavite jedan uz drugi na dnevnom svetlu.',
+    kind:'Brodski pod',
+    sections:[['Kako porediti rustične i ujednačenije uzorke','Pogledajte nekoliko dasaka iz iste kolekcije. Kod prirodnog drveta jedna fotografija ne može prikazati raspon boja i šara između dasaka.'],['Šta pitati pre kupovine','Proverite raspon dimenzija, završnu obradu, način montaže i pokrivenost pakovanja. Pošaljite površinu i adresu kako bismo pripremili obračun.']],
+    faqs:[['Može li se dobiti cena za Hrast Markant?','Cena je na upit. Pošaljite potrebnu kvadraturu i lokaciju kako bismo proverili cenu i isporuku.']],
+    related:['parket','podovi-u-dezenu-hrasta','dostava-podova-srbija'],
+  },
+  {
+    slug:'kompozitni-podovi',
+    title:'Kompozitni podovi — uzorci, dimenzije i cene',
+    description:'Pogledajte svetle i tamne kompozitne podove iz kataloga Velur Podovi. Uporedite specifikacije i zatražite ponudu za isporuku.',
+    intro:'Kod kompozitnog poda birajte prema konkretnom modelu. Uporedite naziv, debljinu, izgled površine i način održavanja pre nego što poručite.',
+    kind:'Kompozitni pod',
+    sections:[['Kako da suzite izbor','Počnite od tri uzorka koja odgovaraju boji zidova i nameštaja. Zatim uporedite dimenzije i proverite ukupnu visinu poda na mestima gde se spaja sa drugom oblogom.'],['Kako da uporedite dve ponude','Proverite šta uključuje cena materijala, koliko pakovanje pokriva i šta još treba planirati za ugradnju, prelaze i isporuku.']],
+    faqs:[['Da li kompozitni pod biram po debljini?','Debljina je važna kod prelaza i vrata. Za izbor proverite i deklarisanu namenu, sastav i uslove održavanja izabranog modela.']],
+    related:['parket','laminat','koliko-poda-kupiti','dostava-podova-srbija'],
+  },
+];
