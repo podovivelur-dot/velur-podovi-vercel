@@ -7,7 +7,7 @@ import {InteriorInspiration} from './interior-inspiration';
 import {DesignSample} from './design-sample';
 import {useEffect,useState} from 'react';
 import {usePathname} from 'next/navigation';
-import {ArrowUpRight,ArrowRight,Menu,X,Droplets,ShieldCheck,Volume2,Clock,Sun} from 'lucide-react';
+import {ArrowUpRight,ArrowLeft,ArrowRight,Menu,X,Droplets,ShieldCheck,Volume2,Clock,Sun} from 'lucide-react';
 import {brand,copy,nav,photos,benefits,solutions,products,productKinds,service,steps,testimonials,labels} from '@/lib/content';
 export function Logo({light=false}:{light?:boolean}){return <Link href="/" className={`logo ${light?'light':''}`} aria-label={labels.logo}><strong>VELUR</strong><span>PODOVI</span></Link>}
 export function Button({href,children,outline=false}:{href:string;children:React.ReactNode;outline?:boolean}){return <Link className={`button ${outline?'outline':''}`} href={href}>{children}<ArrowUpRight size={18}/></Link>}
@@ -29,7 +29,17 @@ export function Header() {
     <Link href={`tel:${brand.phoneHref}`} className="nav-phone">Pozovite <span>{brand.phone}</span></Link>
     <button id="main-menu-toggle" type="button" className="menu-toggle" onClick={() => setOpen(!open)}
       aria-label={open ? labels.closeMenu : labels.menu} aria-controls="main-navigation" aria-expanded={open}>{open ? <X/> : <Menu/>}</button>
-  </div></header>;
+  </div>{path !== '/' && <div className="site-back-bar">
+    <div className="container">
+      <Link className="site-back" href={path.startsWith('/proizvodi/') || path === '/porucivanje' ? '/proizvodi' : '/'}
+        onClick={event => {
+          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !document.referrer) return;
+          if (new URL(document.referrer).origin !== window.location.origin || window.history.length < 2) return;
+          event.preventDefault();
+          window.history.back();
+        }}><ArrowLeft size={17} aria-hidden="true"/> Nazad</Link>
+    </div>
+  </div>}</header>;
 }
 export function SalesOffer() {
   return <section className="container sales-offer">
