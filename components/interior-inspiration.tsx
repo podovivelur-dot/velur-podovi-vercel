@@ -11,11 +11,12 @@ const interiors = [
 
 export function InteriorInspiration() {
   return <section className="container interior-inspiration" id="inspiracija-za-podove">
-    <h2>Inspiracija za izbor poda</h2>
-    <div className="interior-grid">
+    <h2 id="inspiration-title">Inspiracija za izbor poda</h2>
+    <p className="mobile-scroll-hint inspiration-scroll-hint">Prevucite levo ili desno za još ideja.</p>
+    <div className="interior-grid" tabIndex={0} role="region" aria-labelledby="inspiration-title">
       {interiors.map(photo=><figure key={photo.image}>
         <a href={photo.href}>
-          <Image src={`/inspiracija/${photo.image}.webp`} alt={photo.alt} width={900} height={650} unoptimized/>
+          <Image src={`/inspiracija/${photo.image}.webp`} alt={photo.alt} width={900} height={650} loading="lazy" unoptimized/>
           <figcaption>{photo.title}</figcaption>
         </a>
       </figure>)}
