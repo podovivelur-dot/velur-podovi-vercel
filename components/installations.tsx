@@ -30,10 +30,10 @@ export function Installations(){
   return <section className="installations-section" id="nase-ugradnje" aria-labelledby="installations-title">
     <div className="container">
       <div className="installations-heading"><div><p className="eyebrow">{content.eyebrow}</p><h2 id="installations-title">{content.title}</h2></div><div className="installations-intro"><span className="script">{content.script}</span><p>{content.description}</p></div></div>
-      <p className="mobile-scroll-hint">Prevucite levo ili desno za još fotografija.</p>
+      <p className="mobile-scroll-hint installation-scroll-hint">Prevucite levo ili desno za još fotografija.</p>
       <div className="installation-grid" tabIndex={0} role="region" aria-label="Fotografije ugradnji">{content.images.map((image,i)=><figure key={image.src} className="installation-frame">
         <button onClick={e=>{opener.current=e.currentTarget;setIndex(i)}} className="installation-photo" aria-label={`${content.open}: ${image.title}`}>
-          <img src={image.src} srcSet={`${image.src.replace(".webp","-480.webp")} 480w, ${image.src} ${image.width}w`} alt={image.alt} width={image.width} height={image.height} sizes="(max-width:600px) 90vw, (max-width:1100px) 45vw, 23vw" loading="lazy" decoding="async"/>
+          <img src={image.src} srcSet={`${image.src.replace(".webp","-480.webp")} 480w, ${image.src} ${image.width}w`} alt={image.alt} width={image.width} height={image.height} sizes="(max-width:480px) 83vw, (max-width:800px) 360px, (max-width:1100px) 45vw, 23vw" loading="lazy" decoding="async"/>
           <span className="installation-open" aria-hidden="true"><ArrowUpRight size={19}/></span>
         </button>
         <figcaption><span className="installation-number">{String(i+1).padStart(2,'0')}</span><div><h3>{image.title}</h3><p>{image.caption}</p></div></figcaption>
@@ -42,7 +42,7 @@ export function Installations(){
     </div>
     <Dialog open={index!==null} onOpenChange={open=>!open&&setIndex(null)}><DialogContent className="installation-lightbox" showCloseButton={false} onCloseAutoFocus={e=>{e.preventDefault();opener.current?.focus()}}>
       {item&&index!==null&&<><div className="installation-lightbox-top"><div><DialogTitle>{item.title}</DialogTitle><DialogDescription>{item.caption}</DialogDescription></div><DialogClose className="installation-close" aria-label={content.close}><X size={23}/></DialogClose></div>
-        <div className="installation-full-image"><Image key={item.src} src={item.src} alt={item.alt} width={item.width} height={item.height} sizes="90vw" loading="eager"/></div>
+        <div className="installation-full-image"><Image key={item.src} src={item.src} alt={item.alt} width={item.width} height={item.height} sizes="100vw" loading="eager" unoptimized/></div>
         <div className="installation-lightbox-bottom"><button aria-label={content.previous} onClick={()=>setIndex((index+content.images.length-1)%content.images.length)}><ArrowLeft size={21}/></button><span aria-live="polite">{String(index+1).padStart(2,'0')} <i>/</i> {String(content.images.length).padStart(2,'0')}</span><a href={item.src} target="_blank" rel="noreferrer">{content.original}<ArrowUpRight size={15}/></a><button aria-label={content.next} onClick={()=>setIndex((index+1)%content.images.length)}><ArrowRight size={21}/></button></div>
       </>}
     </DialogContent></Dialog>
