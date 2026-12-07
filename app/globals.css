@@ -388,7 +388,7 @@ html,body{max-width:100%;overflow-x:clip}main{min-width:0}.container>*{min-width
 .catalog-main .catalog-more-mobile { display: none; }
 .site-back-bar { border-top: 1px solid var(--line); }
 .site-back { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--espresso); font-size: .875rem; }
-.header:has(.site-back-bar) + main { padding-top: 44px; }
+.header:has(.site-back-bar) + .site-scroll > main { padding-top: 44px; }
 .product-dialog .product-dialog-back { display: inline-flex; align-items: center; justify-content: center; gap: 6px; width: auto; min-width: 70px; padding-inline: 8px; }
 
 @media (max-width: 800px) {
@@ -494,7 +494,32 @@ html,body{max-width:100%;overflow-x:clip}main{min-width:0}.container>*{min-width
     top: calc(80px + env(safe-area-inset-top, 0px));
     max-height: calc(100dvh - 80px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
   }
-  .header + main { padding-top: env(safe-area-inset-top, 0px); }
-  .header:has(.site-back-bar) + main { padding-top: calc(44px + env(safe-area-inset-top, 0px)); }
+  .header + .site-scroll > main { padding-top: env(safe-area-inset-top, 0px); }
+  .header:has(.site-back-bar) + .site-scroll > main { padding-top: calc(44px + env(safe-area-inset-top, 0px)); }
   .installation-lightbox { padding-top: env(safe-area-inset-top, 0px) !important; padding-bottom: env(safe-area-inset-bottom, 0px) !important; }
+}
+
+/* iOS Safari can sample scrolling document content behind its status bar. */
+@supports (-webkit-touch-callout: none) {
+  @media (max-width: 800px) and (pointer: coarse) {
+    html, body {
+      height: 100%;
+      overflow: hidden;
+      overscroll-behavior: none;
+      background-color: var(--cream);
+    }
+
+    .site-scroll {
+      position: fixed;
+      inset: env(safe-area-inset-top, 0px) 0 auto;
+      height: calc(100dvh - env(safe-area-inset-top, 0px));
+      overflow: hidden auto;
+      overscroll-behavior: none;
+      scroll-padding-top: 124px;
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    .header + .site-scroll > main { padding-top: 0; }
+    .header:has(.site-back-bar) + .site-scroll > main { padding-top: 44px; }
+  }
 }
