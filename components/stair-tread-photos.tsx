@@ -1,3 +1,4 @@
+import {PhotoPreview} from './photo-preview';
 import {ArrowUpRight} from 'lucide-react';
 
 export const stairPhotoPath = '/gazista/spc-l-profil-960.webp';
@@ -22,9 +23,9 @@ export function StairTreadGallery() {
     <p className="mobile-scroll-hint">Prevucite za još fotografija.</p>
     <div className="stair-photo-gallery" tabIndex={0} role="region" aria-labelledby="stair-gallery-title">
       {photos.map(photo => <figure key={photo.slug}>
-        <a href={`/gazista/${photo.slug}-960.webp`}>
+        <PhotoPreview src={`/gazista/${photo.slug}-960.webp`} label={photo.caption}>
           <StairPhoto photo={photo} sizes="(max-width: 760px) 80vw, 28vw"/>
-        </a>
+        </PhotoPreview>
         <figcaption>{photo.caption}</figcaption>
       </figure>)}
     </div>
