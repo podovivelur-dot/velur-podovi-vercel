@@ -407,3 +407,60 @@ html,body{max-width:100%;overflow-x:clip}main{min-width:0}.container>*{min-width
   .catalog-full-grid .product-actions { flex-wrap: wrap; gap: 2px 8px; }
   .catalog-full-grid .product-actions a { min-height: 44px; font-size: .75rem; }
 }
+
+.stair-content { display: grid; gap: 36px; padding-bottom: 65px; }
+.stair-content h2 { margin-bottom: .65rem; font-size: clamp(1.75rem, 4vw, 2.6rem); }
+.stair-content p { max-width: 70ch; }
+.stair-specs, .stair-decors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.stair-specs div, .stair-decors a, .stair-guides a { border: 1px solid var(--line); background: var(--white); }
+.stair-specs div { padding: clamp(10px, 3vw, 20px); }
+.stair-specs dd { margin: 0; font-weight: 700; }
+.stair-decors { padding: 0; list-style: none; margin: 16px 0 28px; }
+.stair-decors a { display: block; }
+.stair-decors img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
+.stair-decors span, .stair-guides a { display: block; padding: 12px; }
+.stair-guides { display: flex; flex-wrap: wrap; gap: 10px; }
+.stair-offer { margin: 0; }
+@media (min-width: 800px) {
+  .stair-specs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .stair-decors { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.stair-photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.stair-photo-gallery figure { margin: 0; min-width: 0; }
+.stair-photo-gallery a, .home-stair-photo { display: block; background: var(--sand); }
+.stair-photo-gallery img, .home-stair-photo img { display: block; width: 100%; height: auto; object-fit: cover; }
+.stair-photo-gallery img { aspect-ratio: 4 / 5; }
+.stair-photo-gallery figcaption { margin-top: 8px; color: var(--muted); font-size: .875rem; }
+.home-stair-treads {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  background: var(--white);
+  border: 1px solid var(--line);
+  margin-block: clamp(35px, 6vw, 85px);
+  scroll-margin-top: 100px;
+}
+.home-stair-photo img { aspect-ratio: 5 / 4; object-position: center 57%; }
+.home-stair-copy { padding: clamp(20px, 5vw, 62px); min-width: 0; }
+.home-stair-copy h2 { font-size: clamp(2rem, 5vw, 4rem); }
+.home-stair-copy p { margin: 12px 0 20px; }
+.home-stair-copy .button { max-width: 100%; white-space: normal; }
+@media (max-width: 760px) {
+  .home-stair-treads { grid-template-columns: minmax(0, 1fr); }
+  .stair-photo-gallery {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 12px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+    padding: 3px 3px 12px;
+    scroll-padding-inline: 3px;
+  }
+  .stair-photo-gallery figure { flex: 0 0 80%; max-width: 330px; scroll-snap-align: start; }
+}

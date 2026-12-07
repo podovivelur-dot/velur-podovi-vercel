@@ -1,3 +1,4 @@
+import {stairPaths} from '@/lib/stair-treads';
 import {topics} from '@/lib/topics';
 import {products} from '@/lib/content';
 import {floorVideo} from '@/lib/floor-video';
@@ -6,6 +7,7 @@ import {siteOrigin} from '@/lib/seo';
 export function GET() {
   const paths = [
     '/','/proizvodi','/ugradnja','/o-nama','/galerija','/faq','/kontakt',
+    ...stairPaths,
     ...topics.map(topic => '/'+topic.slug),
   ];
   const escapeXml = (value: string) => value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
