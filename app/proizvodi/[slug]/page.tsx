@@ -1,3 +1,4 @@
+import {PhotoPreview} from '@/components/photo-preview';
 import {catalogCategoryPaths} from '@/lib/catalog-categories';
 import Image from 'next/image';
 import {notFound} from 'next/navigation';
@@ -78,9 +79,9 @@ export default async function Page({params}: Props) {
     </div>
     {gallery && gallery.length > 1 && <section className="product-more-photos">
       <h2>Detalji dezena</h2>
-      <div>{gallery.slice(1).map((src, index) => <a href={src} key={src} aria-label={`Uvećajte fotografiju ${index + 2}`}>
+      <div>{gallery.slice(1).map((src, index) => <PhotoPreview key={src} src={src} label={`${name} – prikaz ${index + 2}`}>
         <Image src={src} width={600} height={600} alt={`${name} – prikaz ${index + 2}`} unoptimized/>
-      </a>)}</div>
+      </PhotoPreview>)}</div>
     </section>}
     <section className="product-service">
       <h2>Dostava i ugradnja</h2>

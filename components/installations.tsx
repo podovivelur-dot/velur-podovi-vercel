@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import {useEffect,useState,useRef} from 'react';
-import {ArrowLeft,ArrowRight,ArrowUpRight,Pause,Play,X} from 'lucide-react';
+import {ArrowLeft,ArrowRight,ArrowUpRight,Pause,Play} from 'lucide-react';
 import {Dialog,DialogContent,DialogTitle,DialogDescription,DialogClose} from '@/components/ui/dialog';
 import {installationShowcase as content} from '@/lib/content';
 
@@ -41,7 +41,7 @@ export function Installations(){
       <div className="installations-bottom"><span>{content.hint}</span><a href="/kontakt" className="text-link">{content.cta}<ArrowUpRight size={17}/></a></div>
     </div>
     <Dialog open={index!==null} onOpenChange={open=>!open&&setIndex(null)}><DialogContent className="installation-lightbox" showCloseButton={false} onCloseAutoFocus={e=>{e.preventDefault();opener.current?.focus()}}>
-      {item&&index!==null&&<><div className="installation-lightbox-top"><div><DialogTitle>{item.title}</DialogTitle><DialogDescription>{item.caption}</DialogDescription></div><DialogClose className="installation-close" aria-label={content.close}><X size={23}/></DialogClose></div>
+      {item&&index!==null&&<><div className="installation-lightbox-top"><div><DialogTitle>{item.title}</DialogTitle><DialogDescription>{item.caption}</DialogDescription></div><DialogClose className="installation-close photo-back"><ArrowLeft size={18} aria-hidden="true"/> Nazad</DialogClose></div>
         <div className="installation-full-image"><Image key={item.src} src={item.src} alt={item.alt} width={item.width} height={item.height} sizes="100vw" loading="eager" unoptimized/></div>
         <div className="installation-lightbox-bottom"><button aria-label={content.previous} onClick={()=>setIndex((index+content.images.length-1)%content.images.length)}><ArrowLeft size={21}/></button><span aria-live="polite">{String(index+1).padStart(2,'0')} <i>/</i> {String(content.images.length).padStart(2,'0')}</span><a href={item.src} target="_blank" rel="noreferrer">{content.original}<ArrowUpRight size={15}/></a><button aria-label={content.next} onClick={()=>setIndex((index+1)%content.images.length)}><ArrowRight size={21}/></button></div>
       </>}
