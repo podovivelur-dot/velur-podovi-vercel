@@ -146,6 +146,7 @@ useEffect(()=>{type Context={registerTool:(tool:object,options:{signal:AbortSign
       {!filtered.length && <div className="empty-state"><p>{labels.empty}</p><button className="text-link" onClick={resetFilters}>{labels.reset}</button></div>}
       <p className="footnote">{copy.catalog.note}</p>
       <nav className="catalog-topic-links" aria-label="Stranice kategorija">
+        <a href="/spc-gazista">SPC gazišta za stepenice</a>
         {productKinds.map(value => <a key={value} href={catalogCategoryPaths[value]}>{value}</a>)}
       </nav>
       </div>
